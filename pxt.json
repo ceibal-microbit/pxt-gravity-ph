@@ -1,0 +1,25 @@
+{
+    "name": "gravity-ph",
+    "version": "2.0.0",
+    "description": "Bloques para el sensor de pH Gravity: Analog pH Sensor V2 (SEN0161-V2) de DFRobot. Incluye herramienta de calibración de 2 puntos.",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "ph.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.0.18",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
