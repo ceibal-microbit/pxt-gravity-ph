@@ -130,7 +130,7 @@ namespace PH {
             phValue = 14;
         }
 
-        return phValue;
+        return Math.round(phValue * 10) / 10;
     }
 
     /**
